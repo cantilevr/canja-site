@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Shows a push to main as a GitHub deployment of its release, in the state of Cloudflare Pages' build.
+# Shows a push to main as a GitHub deployment of its commit, in the state of Cloudflare Pages' build.
 # Usage: record-deployment.sh <sha> <when it was pushed, in epoch seconds>, with GITHUB_REPOSITORY set.
 set -euo pipefail
 
@@ -7,24 +7,14 @@ sha=$1
 pushed_at=$2
 repo=repos/$GITHUB_REPOSITORY
 
-# A pull request merged into main is released by release.yml while this runs.
-tag=
-for _ in {1..30}; do
-  tag=$(git ls-remote --tags origin 'refs/tags/v*' |
-    awk -v sha="$sha" '$1 == sha && !found++ { sub(/^refs\/tags\//, "", $2); print $2 }')
-  [[ -z $tag ]] || break
-  sleep 10
-done
-[[ -n $tag ]] || { echo "$sha reached main with no release" >&2; exit 1; }
-
 # Not marked as a production environment: GitHub makes an earlier deployment inactive only when it isn't.
-id=$(jq -n --arg ref "$tag" \
+id=$(jq -n --arg ref "$sha" \
   '{ref: $ref, environment: "production", production_environment: false, auto_merge: false, required_contexts: []}' |
   gh api "$repo/deployments" --input - -q .id)
 
 set_state() {
   gh api "$repo/deployments/$id/statuses" -f state="$1" \
-    -f environment_url="https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" "${@:2}" > /dev/null
+    -f environment_url="https://github.com/$GITHUB_REPOSITORY/commit/$sha" "${@:2}" > /dev/null
 }
 
 set_state in_progress
@@ -46,11 +36,11 @@ for _ in {1..180}; do
     state=failure
     [[ ${build%% *} != success ]] || state=success
     set_state "$state" -f log_url="${build#* }"
-    echo "$tag: $state"
+    echo "$sha: $state"
     exit
   fi
   sleep 10
 done
 
-echo "Cloudflare Pages did not finish building $tag in 30 minutes" >&2
+echo "Cloudflare Pages did not finish building $sha in 30 minutes" >&2
 false
