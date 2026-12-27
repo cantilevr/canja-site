@@ -8,7 +8,7 @@ Made of `Page`, `HomeIntro` (the title, two lines on Canja, the contact) and `Te
 
 - The contact is the provider's contact address (`src/provider.ts`), a `mailto:` link after
   `homeContact`.
-- The title is "lume"; the description, for search engines, is `homeLead`.
+- The title is "Canja"; the description, for search engines, is `homeLead`.
 
 ## States
 

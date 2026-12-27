@@ -1,7 +1,7 @@
 import type { pt } from "./pt";
 
 export const en: typeof pt = {
-  home: "lume, home",
+  home: "Canja, home",
   language: "Language",
   privacy: "Privacy policy",
   terms: "Terms of service",
@@ -16,5 +16,5 @@ export const en: typeof pt = {
   homeContact: "Get in touch:",
   legal: "Legal",
   notFound: "Page not found",
-  goHome: "Go to lume's home",
+  goHome: "Go to Canja's home",
 };

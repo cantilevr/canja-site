@@ -59,14 +59,14 @@ Except the not-found page, whose header and footer differ (see `pages/not-found.
 
 | Part | Holds |
 |---|---|
-| The header, `SiteHeader` | "lume", linking to the home in the page's language, and the language links, `LanguageLinks`: "PT · EN", the page's language as text and the other as a link to the same page in it, `hreflang` set |
+| The header, `SiteHeader` | "Canja", linking to the home in the page's language, and the language links, `LanguageLinks`: "PT · EN", the page's language as text and the other as a link to the same page in it, `hreflang` set |
 | The footer, `SiteFooter` | The four texts, linked in the page's language, in the order terms, privacy policy, data processing agreement, list of services; the contact address, as a `mailto:` link, after `contact`. Muted, small text; the links one under another on a phone and in a row from `--breakpoint-md`. On a short page it follows the content, since the column can't be stretched to the window's height without a unit |
 
 ## Text on every page
 
 | Key | English | Portuguese |
 |---|---|---|
-| `home`, the header's link's name | lume, home | lume, início |
+| `home`, the header's link's name | Canja, home | Canja, início |
 | `language`, the language links' name | Language | Idioma |
 | `privacy` | Privacy policy | Política de privacidade |
 | `terms` | Terms of service | Termos de serviço |

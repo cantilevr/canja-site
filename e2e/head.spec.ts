@@ -3,20 +3,20 @@ import { expect, test } from "@playwright/test";
 const heads = [
   {
     path: "/pt/",
-    canonical: "https://lumeserve.com/pt/",
+    canonical: "https://canja.pt/pt/",
     alternates: {
-      pt: "https://lumeserve.com/pt/",
-      en: "https://lumeserve.com/en/",
-      "x-default": "https://lumeserve.com/",
+      pt: "https://canja.pt/pt/",
+      en: "https://canja.pt/en/",
+      "x-default": "https://canja.pt/",
     },
   },
   {
     path: "/en/services",
-    canonical: "https://lumeserve.com/en/services",
+    canonical: "https://canja.pt/en/services",
     alternates: {
-      pt: "https://lumeserve.com/pt/services",
-      en: "https://lumeserve.com/en/services",
-      "x-default": "https://lumeserve.com/pt/services",
+      pt: "https://canja.pt/pt/services",
+      en: "https://canja.pt/en/services",
+      "x-default": "https://canja.pt/pt/services",
     },
   },
 ];
@@ -39,12 +39,12 @@ test("robots.txt names the sitemap, which lists each page with its other languag
   request,
 }) => {
   expect(await (await request.get("/robots.txt")).text()).toContain(
-    "Sitemap: https://lumeserve.com/sitemap-index.xml",
+    "Sitemap: https://canja.pt/sitemap-index.xml",
   );
   expect((await request.get("/sitemap-index.xml")).status()).toBe(200);
   const sitemap = await (await request.get("/sitemap-0.xml")).text();
 
   expect(sitemap).toContain(
-    '<url><loc>https://lumeserve.com/pt/services</loc><xhtml:link rel="alternate" hreflang="en" href="https://lumeserve.com/en/services"/>',
+    '<url><loc>https://canja.pt/pt/services</loc><xhtml:link rel="alternate" hreflang="en" href="https://canja.pt/en/services"/>',
   );
 });

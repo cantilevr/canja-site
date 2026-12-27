@@ -22,6 +22,17 @@ for (const { path, lang } of pages) {
     }
   });
 
+  test(`${path}'s header says Canja and links its language's home`, async ({ page }) => {
+    await page.goto(path);
+    const prefix = path.slice(1, 3);
+    const home = page
+      .getByRole("banner")
+      .getByRole("link", { name: prefix === "pt" ? "Canja, início" : "Canja, home", exact: true });
+
+    await expect(home).toHaveText("Canja");
+    await expect(home).toHaveAttribute("href", `/${prefix}/`);
+  });
+
   test(`${path}'s language link reaches the same page in the other language`, async ({ page }) => {
     await page.goto(path);
     const other = path.startsWith("/pt/") ? "en" : "pt";

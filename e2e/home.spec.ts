@@ -27,13 +27,13 @@ const homes = [
 const slugs = ["terms", "privacy", "data-processing-agreement", "services"];
 
 for (const { path, lead, cellar, contact, legal, texts } of homes) {
-  test(`${path} says what lume is and how to reach it`, async ({ page }) => {
+  test(`${path} says what Canja is and how to reach it`, async ({ page }) => {
     await page.goto(path);
     const main = page.getByRole("main");
 
-    await expect(page).toHaveTitle("lume");
+    await expect(page).toHaveTitle("Canja");
     await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", lead);
-    await expect(main.getByRole("heading", { level: 1 })).toHaveText("lume");
+    await expect(main.getByRole("heading", { level: 1 })).toHaveText("Canja");
     await expect(main.getByText(lead)).toBeVisible();
     await expect(main.getByText(cellar)).toBeVisible();
     await expect(main.getByText(contact)).toBeVisible();

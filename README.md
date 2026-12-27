@@ -1,6 +1,6 @@
 # canja-site
 
-Canja's own site, at `lumeserve.com`: what Canja is, how to reach it, and its legal texts (the terms of
+Canja's own site, at `canja.pt`: what Canja is, how to reach it, and its legal texts (the terms of
 service, the privacy policy, the data processing agreement and the list of services), in Portuguese
 and English. This repo holds its code and its own docs, under `docs/`.
 

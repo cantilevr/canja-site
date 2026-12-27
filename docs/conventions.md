@@ -82,7 +82,7 @@ version, tag or release, and a rebased branch needs no rebuild.
 
 | Environment | Address | Built from |
 |---|---|---|
-| Production | `lumeserve.com`; `www.lumeserve.com` redirects to it, 301, by a Cloudflare redirect rule | `main`, so a commit reaches it when `main` is fast-forwarded (doc-6, Until staging exists) or a pull request merges into it |
+| Production | `canja.pt`; `www.canja.pt` redirects to it, 301, by a Cloudflare redirect rule | `main`, so a commit reaches it when `main` is fast-forwarded (doc-6, Until staging exists) or a pull request merges into it |
 | A pull request | Cloudflare's own preview address | Its branch |
 
 `deployment.yml` runs on every push to `main` and shows it in GitHub as a deployment of the commit,
@@ -95,7 +95,7 @@ it. A build that hasn't finished after thirty minutes marks it as an error. Once
 Cloudflare has finished, run the workflow again to correct the state, unless a newer commit has been
 deployed since: the run would show the older one as the latest.
 
-The site knows its own address, `https://lumeserve.com`, as Astro's `site`, for canonical addresses
+The site knows its own address, `https://canja.pt`, as Astro's `site`, for canonical addresses
 and the sitemap.
 
 ## Browsers
