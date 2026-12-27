@@ -45,13 +45,13 @@ scripts/
 
 ## The column
 
-`Page`'s `<main>`, styled in `Page.astro`'s own `<style>`: at most `--container-3xl` wide (768px),
+`Page`'s `<main>`, styled in `Page.astro`'s own `<style>`: at most `--container-3xl` wide (48rem: 768px at the default text size),
 centred, its parts one under another.
 
 | | Padding, top and bottom | Padding, left and right | Between its parts |
 |---|---|---|---|
 | A phone | `--spacing-6` | `--spacing-4` | `--spacing-5` |
-| From `--breakpoint-md` (768px) | `--spacing-10` | `--spacing-8` | `--spacing-6` |
+| From `--breakpoint-md` (48rem) | `--spacing-10` | `--spacing-8` | `--spacing-6` |
 
 ## Every page
 

@@ -6,7 +6,7 @@ import postcssCustomMedia from "postcss-custom-media";
 export default {
   plugins: [
     postcssGlobalData({
-      files: [fileURLToPath(import.meta.resolve("@cantilevr/lume-tokens/tokens.css"))],
+      files: [fileURLToPath(import.meta.resolve("@cantilevr/canja-tokens/tokens.css"))],
     }),
     postcssCustomMedia(),
   ],
