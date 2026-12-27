@@ -5,7 +5,7 @@ texts must hold is in its Legal and compliance document (doc-20).
 
 | Doc | Holds |
 |---|---|
-| [Conventions](conventions.md) | The tools, the rules lint enforces, CI, versions, deploys and the security headers |
+| [Conventions](conventions.md) | The tools, the rules lint enforces, CI, deploys and the security headers |
 | Patterns, under `patterns/` | How every page behaves |
 | Pages, under `pages/`, one file each | Its addresses, what it shows, its states, its text in Portuguese and English, and, until its milestone lands, a link to its design in `canja-designs` |
 

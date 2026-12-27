@@ -1,6 +1,6 @@
 # Conventions
 
-The tools, the rules lint enforces, CI, versions and deploys. They follow `canja-console`'s, except
+The tools, the rules lint enforces, CI and deploys. They follow `canja-console`'s, except
 where a static site with no JavaScript in the browser differs. What every Canja repo follows is in
 `canja-backlog`'s Engineering conventions.
 
@@ -71,35 +71,29 @@ folder. It refuses the commit when one fails or when the installed dependencies 
 never changes or stages a file. The build and the end-to-end tests stay in CI, and so does refusing a
 `package.json` committed without its `pnpm-lock.yaml`, which CI's install does.
 
-## Versions
-
-As `canja-console`'s (doc-6, Versions): a patch on every merge into the integration branch, 0.1.0
-first; `version.yml` comments it on the pull request, `release.yml` tags the merge commit `v<version>`
-with a GitHub release. `release.yml` run by hand, given an integration branch, releases its head after
-a rebase onto `main`, with the same rules as Console's. A pull request merged straight into
-`main` is released too, so every version Cloudflare Pages deploys has a release.
-
 ## Deploys
 
 Cloudflare Pages builds and serves the site, from the project `canja-site` in `canja-infra`'s Terraform.
 The build gets `pnpm_config__auth`, the `read:packages` token, for `@cantilevr/lume-tokens`, as
 Console's does.
 
+Pages builds every commit pushed, so what is deployed is named by its commit: a merge creates no
+version, tag or release, and a rebased branch needs no rebuild.
+
 | Environment | Address | Built from |
 |---|---|---|
-| Production | `lumeserve.com`; `www.lumeserve.com` redirects to it, 301, by a Cloudflare redirect rule | `main`, so a version reaches it when `main` is fast-forwarded (doc-6, Until staging exists) or a pull request merges into it |
+| Production | `lumeserve.com`; `www.lumeserve.com` redirects to it, 301, by a Cloudflare redirect rule | `main`, so a commit reaches it when `main` is fast-forwarded (doc-6, Until staging exists) or a pull request merges into it |
 | A pull request | Cloudflare's own preview address | Its branch |
 
-`deployment.yml` runs on every push to `main` and shows it in GitHub as a deployment of the commit's
-release, in the environment `production`, linking to that release: in progress once the commit has its
-release, then succeeded or failed as Cloudflare Pages' build does, read from the "Cloudflare Pages"
-check it posts on the commit. The same commit carries its previews' checks too, so
-`scripts/record-deployment.sh` leaves out a success that names its branch and a failure that started
-before the push; a failed preview names none, so one that starts after the push and fails before
-production's build ends is taken for it. A commit with no release after five minutes fails the
-workflow and gets no deployment; a build that hasn't finished after thirty marks it as an error. Once
-a build retried in Cloudflare has finished, run the workflow again to correct the state, unless a
-newer version has been deployed since: the run would show the older one as the latest.
+`deployment.yml` runs on every push to `main` and shows it in GitHub as a deployment of the commit,
+in the environment `production`, linking to that commit: in progress at once, then succeeded or
+failed as Cloudflare Pages' build does, read from the "Cloudflare Pages" check it posts on the
+commit. The same commit carries its previews' checks too, so `scripts/record-deployment.sh` leaves
+out a success that names its branch and a failure that started before the push; a failed preview
+names none, so one that starts after the push and fails before production's build ends is taken for
+it. A build that hasn't finished after thirty minutes marks it as an error. Once a build retried in
+Cloudflare has finished, run the workflow again to correct the state, unless a newer commit has been
+deployed since: the run would show the older one as the latest.
 
 The site knows its own address, `https://lumeserve.com`, as Astro's `site`, for canonical addresses
 and the sitemap.
@@ -129,5 +123,4 @@ them in `functions/index.ts` would be a second place to keep in step.
 
 `pnpm dev` runs Astro's dev server; `/` there shows the redirect's choice only through
 `pnpm preview`, which runs `wrangler pages dev` over the build. `pnpm test` runs Vitest; `pnpm e2e`
-runs Playwright against `pnpm preview`, after `pnpm build`. `PACKAGES_READ_TOKEN` goes in
-`.env.local`, which git ignores; `.env.local.example` lists it, empty.
+runs Playwright against `pnpm preview`, after `pnpm build`.

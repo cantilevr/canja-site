@@ -31,8 +31,7 @@ public/
 test/                         the Vitest tests (see testing.md)
 e2e/                          the Playwright tests (see testing.md)
 scripts/
-  version.sh                  the version a merge releases (see conventions.md)
-  rebuild-target.sh           the head a rebuild releases, refused if it isn't an integration branch's or is already released
+  record-deployment.sh        shows a push to `main` as a GitHub deployment (see conventions.md)
 ```
 
 - A page is made only of `layouts/` and `components/`; `components/` holds every HTML element and
