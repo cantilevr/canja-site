@@ -81,7 +81,7 @@ a rebase onto `main`, with the same rules as Console's. A pull request merged st
 
 ## Deploys
 
-Cloudflare Pages builds and serves the site, from the project `lume-site` in `canja-infra`'s Terraform.
+Cloudflare Pages builds and serves the site, from the project `canja-site` in `canja-infra`'s Terraform.
 The build gets `pnpm_config__auth`, the `read:packages` token, for `@cantilevr/lume-tokens`, as
 Console's does.
 
