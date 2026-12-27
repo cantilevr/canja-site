@@ -23,7 +23,7 @@ const noSetHtml = {
 };
 const noDefineVars = {
   selector: "JSXAttribute[name.namespace.name='define'][name.name.name='vars']",
-  message: "No define:vars: custom properties come from lume-tokens.",
+  message: "No define:vars: custom properties come from canja-tokens.",
 };
 const noRaw = {
   selector: "JSXAttribute[name.namespace.name='is'][name.name.name='raw']",

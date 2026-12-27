@@ -1,6 +1,6 @@
 import { fileURLToPath } from "node:url";
 
-const tokens = fileURLToPath(import.meta.resolve("@cantilevr/lume-tokens/tokens.css"));
+const tokens = fileURLToPath(import.meta.resolve("@cantilevr/canja-tokens/tokens.css"));
 
 export default {
   referenceFiles: [tokens],
@@ -26,16 +26,16 @@ export default {
       },
       {
         message:
-          "Every value comes from lume-tokens: no fallback, no system colour, no keyword width.",
+          "Every value comes from canja-tokens: no fallback, no system colour, no keyword width.",
       },
     ],
     "property-disallowed-list": [
       ["/^--/"],
-      { message: "Custom properties come from lume-tokens." },
+      { message: "Custom properties come from canja-tokens." },
     ],
     "at-rule-disallowed-list": [
       ["custom-media"],
-      { message: "Custom media queries come from lume-tokens." },
+      { message: "Custom media queries come from canja-tokens." },
     ],
     "scale-unlimited/declaration-strict-value": [
       ["font", "font-family", "font-size", "font-weight", "line-height", "letter-spacing"],

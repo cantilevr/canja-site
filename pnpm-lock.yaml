@@ -191,9 +191,9 @@ importers:
       '@astrojs/sitemap':
         specifier: 3.7.8
         version: 3.7.8
-      '@cantilevr/lume-tokens':
-        specifier: 0.3.0
-        version: 0.3.0
+      '@cantilevr/canja-tokens':
+        specifier: 0.0.1
+        version: 0.0.1
       '@fontsource-variable/geist':
         specifier: 5.3.1
         version: 5.3.1
@@ -550,9 +550,9 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@cantilevr/lume-tokens@0.3.0':
-    resolution: {integrity: sha512-tTn4fgdDkfu6w2z+z8Ylg5aSgsf5cER1MohrCOzdbue6klR4PX/7h77dzy3HCTt4NPsipj7+oDPZe+lrt8le6Q==, tarball: https://npm.pkg.github.com/download/@cantilevr/lume-tokens/0.3.0/e36a9b0b1a7a3e263414e4555bc114b3cfe79c19}
-    engines: {node: '>=24'}
+  '@cantilevr/canja-tokens@0.0.1':
+    resolution: {integrity: sha512-sWob1T2FJMj48uKxZ647iQbOMx1iw5PFID5/6PjjiiBV65uEvxEGomSnkxC3ZlwU+yn4QmwEZqudxMJHTQRamA==, tarball: https://npm.pkg.github.com/download/@cantilevr/canja-tokens/0.0.1/a46f9db0e2977a8d588115afc7f3e5a29d013fd9}
+    engines: {node: 26.x}
 
   '@capsizecss/unpack@4.0.1':
     resolution: {integrity: sha512-CuNiSqg7+e1cO/GjffyMOm5Tt2jUF9CWHHnvQ/UkqvtkGfHdgwEC0wpmq7fkN3gxwpRnrAN0WzO3vREKmNolMQ==}
@@ -4428,7 +4428,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cantilevr/lume-tokens@0.3.0': {}
+  '@cantilevr/canja-tokens@0.0.1': {}
 
   '@capsizecss/unpack@4.0.1':
     dependencies:

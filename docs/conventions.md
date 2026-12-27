@@ -11,7 +11,7 @@ where a static site with no JavaScript in the browser differs. What every Canja 
 | Site | Astro, static output (`output: 'static'`), with no client-side JavaScript: no island, no `<script>` |
 | Texts | Markdown, Astro's content collections, rendered by the `unified()` processor from `@astrojs/markdown-remark`, for its remark and rehype plugins (see `patterns/texts.md`) |
 | The root's redirect | A Cloudflare Pages Function, `functions/index.ts`, the only code that runs on a request (see `patterns/language.md`) |
-| Tokens | `@cantilevr/lume-tokens`, as CSS variables, and its breakpoint as a custom media query, `@media (--breakpoint-md)` |
+| Tokens | `@cantilevr/canja-tokens`, as CSS variables, and its breakpoint as a custom media query, `@media (--breakpoint-md)` |
 | Custom media | `postcss-custom-media` compiles `@media (--breakpoint-md)` to its width, since browsers don't read custom media yet; `@csstools/postcss-global-data` gives it the tokens' `tokens.css`, so a component's `<style>` needn't import it (`postcss.config.js`) |
 | Font | Geist, from `@fontsource-variable/geist`, bundled with the site |
 | Search engines | `@astrojs/sitemap`, and `robots.txt` (see `patterns/language.md`); the sitemap writes each home with its slash, `/pt/`, as Pages serves it |
@@ -36,7 +36,7 @@ named exports only (except the config files and Astro's own files, which export 
   (`function-disallowed-list`), and every font property a `var(--...)`
   (`declaration-strict-value`); no `env()`, system colour or keyword border width. No style
   declares a custom property (`property-disallowed-list`), and every `var(--...)` names one in
-  `@cantilevr/lume-tokens`' `tokens.css`, with no fallback
+  `@cantilevr/canja-tokens`' `tokens.css`, with no fallback
   (`stylelint-value-no-unknown-custom-properties`).
 - A width in a media query is the tokens' breakpoint, `@media (--breakpoint-md)`: a literal width
   such as `(min-width: 40em)` fails, since its unit does (`unit-allowed-list`); a name not in
@@ -74,7 +74,7 @@ never changes or stages a file. The build and the end-to-end tests stay in CI, a
 ## Deploys
 
 Cloudflare Pages builds and serves the site, from the project `canja-site` in `canja-infra`'s Terraform.
-The build gets `pnpm_config__auth`, the `read:packages` token, for `@cantilevr/lume-tokens`, as
+The build gets `pnpm_config__auth`, the `read:packages` token, for `@cantilevr/canja-tokens`, as
 Console's does.
 
 Pages builds every commit pushed, so what is deployed is named by its commit: a merge creates no
