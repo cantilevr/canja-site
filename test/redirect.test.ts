@@ -23,7 +23,7 @@ describe("the root's language", () => {
 
 describe("the root", () => {
   it("redirects 302, varies by Accept-Language and is never cached", () => {
-    const request = new Request("https://lumeserve.com/", {
+    const request = new Request("https://canja.pt/", {
       headers: { "Accept-Language": "en-GB" },
     });
 

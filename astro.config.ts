@@ -5,7 +5,7 @@ import { fillProvider } from "@/content/provider";
 import { wrapTables } from "@/content/tables";
 
 export default defineConfig({
-  site: "https://lumeserve.com",
+  site: "https://canja.pt",
   output: "static",
   build: { format: "preserve", inlineStylesheets: "never" },
   markdown: { processor: unified({ remarkPlugins: [fillProvider], rehypePlugins: [wrapTables] }) },

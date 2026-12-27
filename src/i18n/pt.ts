@@ -1,5 +1,5 @@
 export const pt = {
-  home: "lume, início",
+  home: "Canja, início",
   language: "Idioma",
   privacy: "Política de privacidade",
   terms: "Termos de serviço",

@@ -5,6 +5,11 @@ for (const path of ["/an-unknown-address", "/pt/an-unknown-text", "/en/an-unknow
     const response = await page.goto(path);
 
     expect(response?.status()).toBe(404);
+    await expect(page).toHaveTitle("Canja");
+    await expect(page.getByRole("banner").getByRole("link", { name: "Canja" })).toHaveAttribute(
+      "href",
+      "/",
+    );
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText([
       "Página não encontrada",
@@ -14,7 +19,7 @@ for (const path of ["/an-unknown-address", "/pt/an-unknown-text", "/en/an-unknow
       "href",
       "/pt/",
     );
-    await expect(page.getByRole("link", { name: "Go to lume's home" })).toHaveAttribute(
+    await expect(page.getByRole("link", { name: "Go to Canja's home" })).toHaveAttribute(
       "href",
       "/en/",
     );

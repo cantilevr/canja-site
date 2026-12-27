@@ -35,6 +35,19 @@ for (const { path, lang } of pages) {
   });
 }
 
+for (const { path } of pages) {
+  test(`${path}'s header says Canja and links its language's home`, async ({ page }) => {
+    await page.goto(path);
+    const lang = path.slice(1, 3);
+    const home = page
+      .getByRole("banner")
+      .getByRole("link", { name: lang === "pt" ? "Canja, início" : "Canja, home", exact: true });
+
+    await expect(home).toHaveText("Canja");
+    await expect(home).toHaveAttribute("href", `/${lang}/`);
+  });
+}
+
 for (const { path } of texts) {
   test(`${path} shows the date it last changed`, async ({ page }) => {
     await page.goto(path);
