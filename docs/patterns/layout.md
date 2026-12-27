@@ -20,7 +20,7 @@ src/
     legal.ts                  each language's text pages, refusing a text missing in one language or with a different `updated` in each
     tables.ts                 the rehype plugin that lets a text's table scroll within itself
     provider.ts               the remark plugin that writes the provider's fields into a text (see texts.md)
-  provider.ts                 who lume is, read by every text (see texts.md)
+  provider.ts                 who Canja is, read by every text (see texts.md)
   i18n/                       the site's own words, pt.ts and en.ts, checked against each other by the type check; index.ts, the languages, dates, a page's address and the four texts in the order the home and the footer list them
   styles/                     the global styles, every value a token
 functions/
@@ -36,7 +36,7 @@ scripts/
 ```
 
 - A page is made only of `layouts/` and `components/`; `components/` holds every HTML element and
-  class, styled in its own scoped `<style>`, and takes every value from `lume-tokens`. A text's own
+  class, styled in its own scoped `<style>`, and takes every value from `canja-tokens`. A text's own
   HTML, from its Markdown, is styled by `TextBody`, through `:global()` within its scope.
 - Pages are built as `build.format: 'preserve'`: a text is `pt/services.html`, which Pages serves at
   `/pt/services`, and a home is `pt/index.html`, at `/pt/`.

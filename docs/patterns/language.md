@@ -2,7 +2,7 @@
 
 Every page exists in Portuguese and English, each at its own address, so a link always opens the
 language it names, and search engines index both. The site can't choose for the reader the way
-`lume-cellar` does, since it's static; only `/` chooses.
+`canja-cellar` does, since it's static; only `/` chooses.
 
 | Address | Language |
 |---|---|
@@ -18,7 +18,7 @@ language it names, and search engines index both. The site can't choose for the 
   no-store`, and keeps nothing. 302, not 301, since the choice is the reader's, not the address's.
 - **`/pt` and `/en` without the slash** redirect to `/pt/` and `/en/`, as Pages does for a folder.
 - **The language links** go to the same page in the other language; no cookie keeps the choice.
-- **Other repos link by language:** `lume-cellar`'s footer and Console link to `/pt/...` or `/en/...`,
+- **Other repos link by language:** `canja-cellar`'s footer and Console link to `/pt/...` or `/en/...`,
   the language of the page the link is on.
 - **Dates** show as `Intl.DateTimeFormat` writes them: "15 de dezembro de 2026", "15 December 2026".
 

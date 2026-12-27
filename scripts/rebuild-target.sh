@@ -6,7 +6,7 @@ set -euo pipefail
 
 branch=${1:-}
 
-if [[ ! $branch =~ ^[^/]+/[^/]+$ || $branch == refs/* || $branch == lume-* || $branch == renovate/* || $branch == main ]]; then
+if [[ ! $branch =~ ^[^/]+/[^/]+$ || $branch == refs/* || $branch == canja-* || $branch == renovate/* || $branch == main ]]; then
   echo "$branch is not an integration branch: give one named <a>/<b>, never main, a task branch or a Renovate branch" >&2
   exit 1
 fi

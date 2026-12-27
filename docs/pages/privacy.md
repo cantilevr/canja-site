@@ -1,14 +1,14 @@
 # Privacy policy
 
-`/pt/privacy` and `/en/privacy`: what lume does with personal data, as controller, for its customers
-and for the people who browse its customers' public pages. What lume holds for its customers' own
+`/pt/privacy` and `/en/privacy`: what Canja does with personal data, as controller, for its customers
+and for the people who browse its customers' public pages. What Canja holds for its customers' own
 customers and staff, as processor, is the data processing agreement's.
 
 Made of `LegalText`, from `src/content/legal/{pt,en}/privacy.md` (see `patterns/texts.md`).
 
 ## What it holds
 
-An introduction: lume is the controller for its customers' data and for the people who browse their
+An introduction: Canja is the controller for its customers' data and for the people who browse their
 public pages; what a customer keeps about its own customers and staff is the data processing
 agreement's, linked. Then, each a `##` section:
 
@@ -22,8 +22,8 @@ agreement's, linked. Then, each a `##` section:
 | Your rights | A table, Right, What you can ask: access, correction, erasure, restriction, portability, objection. How to ask (the contact address); the answer within a month; the right to complain to the CNPD |
 | Changes | Shown here, with the date it was last updated |
 
-The names in the device table are the code's: lume-api's `SessionCookie`, lume-console's sidebar and
-its storage keys, and lume-cellar's `lume_lang` and `lume_cart`. A change to one changes this text,
+The names in the device table are the code's: canja-api's `SessionCookie`, canja-console's sidebar and
+its storage keys, and canja-cellar's `lume_lang` and `lume_cart`. A change to one changes this text,
 with a new `updated`.
 
 ## Text

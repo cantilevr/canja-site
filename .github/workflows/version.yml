@@ -25,7 +25,7 @@ jobs:
         run: |
           marker='<!-- lume-version -->'
           body="$marker
-          Merging this releases **lume-site v$VERSION**."
+          Merging this releases **canja-site v$VERSION**."
           id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
             -q ".[] | select(.body | startswith(\"$marker\")) | .id" | head -n 1)
           if [ -n "$id" ]; then

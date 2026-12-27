@@ -1,6 +1,6 @@
 # Data processing agreement
 
-`/pt/data-processing-agreement` and `/en/data-processing-agreement`: lume as processor of the personal
+`/pt/data-processing-agreement` and `/en/data-processing-agreement`: Canja as processor of the personal
 data its customers hold about others, their guests, buyers and staff (GDPR article 28). It's part of
 the terms of service, so it's accepted with them.
 

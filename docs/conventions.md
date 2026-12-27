@@ -1,8 +1,8 @@
 # Conventions
 
-The tools, the rules lint enforces, CI, versions and deploys. They follow `lume-console`'s, except
-where a static site with no JavaScript in the browser differs. What every lume repo follows is in
-`lume-backlog`'s Engineering conventions.
+The tools, the rules lint enforces, CI, versions and deploys. They follow `canja-console`'s, except
+where a static site with no JavaScript in the browser differs. What every Canja repo follows is in
+`canja-backlog`'s Engineering conventions.
 
 | Piece | Choice |
 |---|---|
@@ -22,7 +22,7 @@ No Sentry, no analytics and no cookies: nothing runs in the browser, and the red
 
 ## Code style
 
-As `lume-console`'s, where it applies: Prettier's defaults with a 100-character line, one import block,
+As `canja-console`'s, where it applies: Prettier's defaults with a 100-character line, one import block,
 named exports only (except the config files and Astro's own files, which export what Astro reads),
 `type` never `interface`, no `enum`, no `any`, comments only for what the code doesn't say.
 
@@ -53,7 +53,7 @@ named exports only (except the config files and Astro's own files, which export 
 
 ## Renovate
 
-As `lume-console`'s: `@cantilevr` packages read from GitHub Packages with `PACKAGES_READ_TOKEN`, each new
+As `canja-console`'s: `@cantilevr` packages read from GitHub Packages with `PACKAGES_READ_TOKEN`, each new
 version in a pull request of its own, the rest in the weekly group.
 
 ## CI
@@ -73,7 +73,7 @@ never changes or stages a file. The build and the end-to-end tests stay in CI, a
 
 ## Versions
 
-As `lume-console`'s (doc-6, Versions): a patch on every merge into the integration branch, 0.1.0
+As `canja-console`'s (doc-6, Versions): a patch on every merge into the integration branch, 0.1.0
 first; `version.yml` comments it on the pull request, `release.yml` tags the merge commit `v<version>`
 with a GitHub release. `release.yml` run by hand, given an integration branch, releases its head after
 a rebase onto `main`, with the same rules as Console's. A pull request merged straight into
@@ -81,7 +81,7 @@ a rebase onto `main`, with the same rules as Console's. A pull request merged st
 
 ## Deploys
 
-Cloudflare Pages builds and serves the site, from the project `lume-site` in `lume-infra`'s Terraform.
+Cloudflare Pages builds and serves the site, from the project `lume-site` in `canja-infra`'s Terraform.
 The build gets `pnpm_config__auth`, the `read:packages` token, for `@cantilevr/lume-tokens`, as
 Console's does.
 

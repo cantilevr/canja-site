@@ -1,6 +1,6 @@
 # List of services
 
-`/pt/services` and `/en/services`: every service that receives personal data from lume today: what
+`/pt/services` and `/en/services`: every service that receives personal data from Canja today: what
 it receives and where. The privacy policy and the data processing agreement link to it. A milestone
 that brings a new service adds it here (doc-20, Services that receive personal data).
 
