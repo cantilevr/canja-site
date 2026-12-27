@@ -1,7 +1,7 @@
-# lume-site
+# canja-site
 
-lume-site's own docs are under `docs/`; read `docs/README.md` first. Everything else (the task, the
-roadmap, what lume's legal texts must hold) is in `lume-backlog`, read through the `cantilevr` skills.
+canja-site's own docs are under `docs/`; read `docs/README.md` first. Everything else (the task, the
+roadmap, what Canja's legal texts must hold) is in `canja-backlog`, read through the `cantilevr` skills.
 
 - Code is written from `docs/`: read the docs for what you're changing before changing it.
 - A change to what a doc describes updates that doc in the same commit. If a doc and the code

@@ -1,9 +1,9 @@
 # Home
 
-`/pt/` and `/en/`: what lume is, how to reach it, and the legal texts. `/` redirects to one (see
+`/pt/` and `/en/`: what Canja is, how to reach it, and the legal texts. `/` redirects to one (see
 `patterns/language.md`).
 
-Made of `Page`, `HomeIntro` (the title, two lines on lume, the contact) and `TextList` (a rule,
+Made of `Page`, `HomeIntro` (the title, two lines on Canja, the contact) and `TextList` (a rule,
 `legal` from `layout.md`, and the four texts, in the footer's order).
 
 - The contact is the provider's contact address (`src/provider.ts`), a `mailto:` link after

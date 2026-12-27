@@ -1,14 +1,14 @@
 # Terms of service
 
-`/pt/terms` and `/en/terms`: the contract between lume and each customer. A customer accepts them by
-using lume; Console's sign-in says so, and links them (see `lume-console`'s sign-in page).
+`/pt/terms` and `/en/terms`: the contract between Canja and each customer. A customer accepts them by
+using Canja; Console's sign-in says so, and links them (see `canja-console`'s sign-in page).
 
 Made of `LegalText`, from `src/content/legal/{pt,en}/terms.md` (see `patterns/texts.md`).
 
 ## What it holds
 
 An introduction: the terms are the contract with each customer, the business or sole trader that
-uses lume, and using lume accepts them, as Console's sign-in says. The party is "the customer" ("o
+uses Canja, and using Canja accepts them, as Console's sign-in says. The party is "the customer" ("o
 cliente"), as in the data processing agreement, which is part of them. Then, each a `##` section:
 
 | Section, English | Section, Portuguese | Holds |
