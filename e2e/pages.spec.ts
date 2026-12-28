@@ -47,6 +47,12 @@ for (const { path, lang } of pages) {
 }
 
 for (const { path } of texts) {
+  test(`${path} never says lume`, async ({ page }) => {
+    await page.goto(path);
+
+    expect(await page.content()).not.toMatch(/lume/i);
+  });
+
   test(`${path} shows the date it last changed`, async ({ page }) => {
     await page.goto(path);
 
@@ -95,6 +101,6 @@ for (const { path } of pages) {
     ].entries()) {
       await expect(links.nth(i)).toHaveAttribute("href", `/${lang}/${slug}`);
     }
-    await expect(footer.locator('a[href="mailto:privacidade@lumeserve.com"]')).toHaveCount(1);
+    await expect(footer.locator('a[href="mailto:privacidade@canja.pt"]')).toHaveCount(1);
   });
 }

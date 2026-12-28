@@ -5,7 +5,7 @@ const homes = [
     path: "/pt/",
     lead: "Software para restaurantes e vendedores de vinho, a começar em Portugal.",
     cellar: "Cellar: o catálogo de um vendedor de vinhos, partilhado online com os compradores.",
-    contact: "Fale connosco: privacidade@lumeserve.com",
+    contact: "Fale connosco: privacidade@canja.pt",
     legal: "Informação legal",
     texts: [
       "Termos de serviço",
@@ -18,7 +18,7 @@ const homes = [
     path: "/en/",
     lead: "Software for restaurants and wine sellers, starting in Portugal.",
     cellar: "Cellar: a wine seller's catalogue, shared online with buyers.",
-    contact: "Get in touch: privacidade@lumeserve.com",
+    contact: "Get in touch: privacidade@canja.pt",
     legal: "Legal",
     texts: ["Terms of service", "Privacy policy", "Data processing agreement", "List of services"],
   },
@@ -37,9 +37,9 @@ for (const { path, lead, cellar, contact, legal, texts } of homes) {
     await expect(main.getByText(lead)).toBeVisible();
     await expect(main.getByText(cellar)).toBeVisible();
     await expect(main.getByText(contact)).toBeVisible();
-    await expect(main.getByRole("link", { name: "privacidade@lumeserve.com" })).toHaveAttribute(
+    await expect(main.getByRole("link", { name: "privacidade@canja.pt" })).toHaveAttribute(
       "href",
-      "mailto:privacidade@lumeserve.com",
+      "mailto:privacidade@canja.pt",
     );
   });
 

@@ -64,9 +64,7 @@ for (const {
   test(`${path} gives the contact address and links the list of services`, async ({ page }) => {
     await page.goto(path);
 
-    await expect(page.locator('main a[href="mailto:privacidade@lumeserve.com"]')).not.toHaveCount(
-      0,
-    );
+    await expect(page.locator('main a[href="mailto:privacidade@canja.pt"]')).not.toHaveCount(0);
     await page.getByRole("main").getByRole("link", { name: services }).click();
     await expect(page).toHaveURL(path.replace("privacy", "services"));
   });
@@ -80,22 +78,22 @@ for (const {
 
   test(`${path} lists what's kept on the device`, async ({ page }) => {
     await page.goto(path);
-    const table = page.getByRole("table").filter({ hasText: "lume_session" });
+    const table = page.getByRole("table").filter({ hasText: "canja_session" });
 
     await expect(table.getByRole("columnheader")).toHaveText(device);
     const names = table.getByRole("row").filter({ has: page.getByRole("cell") });
     await expect(names.locator("td:first-child")).toHaveText([
-      "lume_session",
+      "canja_session",
       "sidebar_state",
-      "lume.lastAccount",
-      "lume.language",
-      "lume_lang",
-      "lume_cart",
+      "canja.lastAccount",
+      "canja.language",
+      "canja_lang",
+      "canja_cart",
       place,
     ]);
-    await expect(names.filter({ hasText: "lume_session" })).toContainText("lumeserve.com");
-    await expect(names.filter({ hasText: "lume_lang" })).toContainText(/6 (meses|months)/);
-    await expect(names.filter({ hasText: "lume_cart" })).toContainText(/30 (dias|days)/);
+    await expect(names.filter({ hasText: "canja_session" })).toContainText("canja.pt");
+    await expect(names.filter({ hasText: "canja_lang" })).toContainText(/6 (meses|months)/);
+    await expect(names.filter({ hasText: "canja_cart" })).toContainText(/30 (dias|days)/);
   });
 
   test(`${path} gives each kind of data it holds its legal basis`, async ({ page }) => {

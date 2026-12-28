@@ -1,14 +1,14 @@
 ---
 title: Data processing agreement
-description: How lume handles, as processor, the personal data its customers hold about their own customers and staff.
-updated: 2026-12-15
+description: How Canja handles, as processor, the personal data its customers hold about their own customers and staff.
+updated: 2026-12-28
 ---
 
-This agreement says how we handle the personal data the customer keeps in lume about other people: their own customers, buyers and staff. It's part of the terms of service, so accepting them is accepting it too. It meets article 28 of the General Data Protection Regulation (GDPR).
+This agreement says how we handle the personal data the customer keeps in Canja about other people: their own customers, buyers and staff. It's part of the terms of service, so accepting them is accepting it too. It meets article 28 of the General Data Protection Regulation (GDPR).
 
 ## The parties
 
-The customer is the controller: they decide what data they keep in lume, and what for. lume, provided by {provider.name}, is the processor: we handle that data on the customer's behalf. For anything about this agreement, write to [{provider.contact}](mailto:{provider.contact}).
+The customer is the controller: they decide what data they keep in Canja, and what for. Canja, provided by {provider.name}, is the processor: we handle that data on the customer's behalf. For anything about this agreement, write to [{provider.contact}](mailto:{provider.contact}).
 
 ## What we process
 
@@ -16,17 +16,17 @@ We handle only the data the customer's products hold, and only to give them thos
 
 ## Confidentiality and security
 
-Only the people who work on lume can reach the data, only when it's needed to give the products, and each is bound to keep it confidential. We protect it like this:
+Only the people who work on Canja can reach the data, only when it's needed to give the products, and each is bound to keep it confidential. We protect it like this:
 
 | Measure | How |
 | --- | --- |
-| Encryption in transit | Every connection to lume is encrypted, with TLS 1.2 or later |
-| Access by key | Our server takes only two kinds of connection from outside: Cloudflare's, which serves lume's addresses, and the one used to administer the server, which needs a key |
+| Encryption in transit | Every connection to Canja is encrypted, with TLS 1.2 or later |
+| Access by key | Our server takes only two kinds of connection from outside: Cloudflare's, which serves Canja's addresses, and the one used to administer the server, which needs a key |
 | Backups | Continuous, in the European Union, kept 7 days, to recover the data if something fails |
 
 ## Other services
 
-We use other services to provide lume, and each receives only the data it needs for that. The [list of services](services) says which they are, what each receives, and where.
+We use other services to provide Canja, and each receives only the data it needs for that. The [list of services](services) says which they are, what each receives, and where.
 
 Before we start using a new service, we tell the customer by email 30 days ahead. If the customer objects, they may end the contract before the new service is used.
 
@@ -40,7 +40,7 @@ We help the customer answer the people whose data they keep, when those people u
 
 ## When the customer leaves
 
-If the customer asks within 30 days of leaving lume, we return their data. After those 30 days we delete it, and it's gone from the backups within 7 days more. We keep only what the law requires us to keep.
+If the customer asks within 30 days of leaving Canja, we return their data. After those 30 days we delete it, and it's gone from the backups within 7 days more. We keep only what the law requires us to keep.
 
 ## Audits
 

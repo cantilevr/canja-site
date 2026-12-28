@@ -1,18 +1,18 @@
 ---
 title: Privacy policy
-description: What lume does with the personal data of its customers and of the people who browse its customers' public pages.
-updated: 2026-12-22
+description: What Canja does with the personal data of its customers and of the people who browse its customers' public pages.
+updated: 2026-12-28
 ---
 
-This policy says what lume does with the personal data of its customers (the people who use Console) and of the people who browse its customers' public pages, such as a seller's catalogue. For this data, we are the controller. The data a customer keeps in lume about its own customers and staff is the customer's, and the [data processing agreement](data-processing-agreement) governs it.
+This policy says what Canja does with the personal data of its customers (the people who use Console) and of the people who browse its customers' public pages, such as a seller's catalogue. For this data, we are the controller. The data a customer keeps in Canja about its own customers and staff is the customer's, and the [data processing agreement](data-processing-agreement) governs it.
 
 ## Who we are
 
-lume is provided by {provider.name}. For anything about your personal data, write to [{provider.contact}](mailto:{provider.contact}).
+Canja is provided by {provider.name}. For anything about your personal data, write to [{provider.contact}](mailto:{provider.contact}).
 
 ## What we hold, and why
 
-We hold only what we need to give you lume:
+We hold only what we need to give you Canja:
 
 | Data | Whose | What for | Legal basis |
 | --- | --- | --- | --- |
@@ -20,8 +20,8 @@ We hold only what we need to give you lume:
 | The business's details: name, logo, address, WhatsApp contact | Customers | Shown publicly to buyers; personal data when the customer is a sole trader | Performing the contract |
 | IP address, browser | Whoever opens a customer's public page | Serving the pages; kept only in Cloudflare's own retention, never in our logs or our error reports | Our legitimate interest in serving the pages and protecting them |
 | Your email address and your message, if you write to us | Whoever writes to us | Answering you | Our legitimate interest in answering you |
-| The agents you connect, with when each was connected and last used | Customers | Letting each agent work in lume on behalf of whoever connected it | Performing the contract |
-| IP address | Whoever calls lume's API without signing in | Limiting how many calls one address makes; counted only in memory, never stored or logged | Our legitimate interest in protecting lume from too many calls |
+| The agents you connect, with when each was connected and last used | Customers | Letting each agent work in Canja on behalf of whoever connected it | Performing the contract |
+| IP address | Whoever calls Canja's API without signing in | Limiting how many calls one address makes; counted only in memory, never stored or logged | Our legitimate interest in protecting Canja from too many calls |
 
 Without a name and an email, we can't open an account; nothing else is required. We make no automated decisions about you, and no profiles.
 
@@ -43,7 +43,7 @@ The IP address and browser of whoever opens a public page are kept only as long 
 
 ## Who receives it
 
-The services we use to give you lume receive the data they need for it and only that. The [list of services](services) says which they are, what each receives, and where. We don't sell personal data.
+The services we use to give you Canja receive the data they need for it and only that. The [list of services](services) says which they are, what each receives, and where. We don't sell personal data.
 
 ## What's kept on your device
 
@@ -51,12 +51,12 @@ None of this asks for your consent: each is needed for what you asked of us. Non
 
 | Name | Where | How long | What for |
 | --- | --- | --- | --- |
-| `lume_session` | A Console cookie, sent to every lumeserve.com address | Until the session ends, or 30 days unused | Keeping you signed in |
+| `canja_session` | A Console cookie, sent to every canja.pt address | Until the session ends, or 30 days unused | Keeping you signed in |
 | `sidebar_state` | A Console cookie | 7 days | Remembering whether you left the sidebar open or closed |
-| `lume.lastAccount` | The browser's storage, in Console | Until you sign out, or clear it | Opening Console in the last account you used |
-| `lume.language` | The browser's storage, in Console | Until you clear it | Remembering the language you picked |
-| `lume_lang` | A catalogue cookie, on cellar.lumeserve.com | 6 months | Remembering the language you picked; set only when you pick one |
-| `lume_cart` | A cookie for one seller's catalogue, on cellar.lumeserve.com | 30 days from its last change | Keeping the cart you're filling in |
+| `canja.lastAccount` | The browser's storage, in Console | Until you sign out, or clear it | Opening Console in the last account you used |
+| `canja.language` | The browser's storage, in Console | Until you clear it | Remembering the language you picked |
+| `canja_lang` | A catalogue cookie, on garrafeira.canja.pt | 6 months | Remembering the language you picked; set only when you pick one |
+| `canja_cart` | A cookie for one seller's catalogue, on garrafeira.canja.pt | 30 days from its last change | Keeping the cart you're filling in |
 | The place in the catalogue | The tab's storage, in a catalogue | While the tab is open | Going back to the same place in the catalogue |
 
 ## Your rights
