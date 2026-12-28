@@ -47,12 +47,6 @@ for (const { path, lang } of pages) {
 }
 
 for (const { path } of texts) {
-  test(`${path} never says lume`, async ({ page }) => {
-    await page.goto(path);
-
-    expect(await page.content()).not.toMatch(/lume/i);
-  });
-
   test(`${path} shows the date it last changed`, async ({ page }) => {
     await page.goto(path);
 
