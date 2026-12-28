@@ -1,18 +1,18 @@
 ---
 title: Política de privacidade
-description: O que o lume faz com os dados pessoais dos seus clientes e de quem visita as páginas públicas dos clientes.
-updated: 2026-12-22
+description: O que a Canja faz com os dados pessoais dos seus clientes e de quem visita as páginas públicas dos clientes.
+updated: 2026-12-28
 ---
 
-Esta política diz o que o lume faz com os dados pessoais dos seus clientes (quem usa o Console) e de quem visita as páginas públicas dos clientes, como o catálogo de um vendedor. Quanto a estes dados, somos o responsável pelo tratamento. Os dados que um cliente guarda no lume sobre os seus próprios clientes e a sua equipa são dele, e regem-se pelo [acordo de tratamento de dados](data-processing-agreement).
+Esta política diz o que a Canja faz com os dados pessoais dos seus clientes (quem usa o Console) e de quem visita as páginas públicas dos clientes, como o catálogo de um vendedor. Quanto a estes dados, somos o responsável pelo tratamento. Os dados que um cliente guarda na Canja sobre os seus próprios clientes e a sua equipa são dele, e regem-se pelo [acordo de tratamento de dados](data-processing-agreement).
 
 ## Quem somos
 
-O lume é prestado por {provider.name}. Para qualquer assunto sobre os seus dados pessoais, escreva para [{provider.contact}](mailto:{provider.contact}).
+A Canja é prestada por {provider.name}. Para qualquer assunto sobre os seus dados pessoais, escreva para [{provider.contact}](mailto:{provider.contact}).
 
 ## O que guardamos, e porquê
 
-Guardamos apenas aquilo de que precisamos para lhe dar o lume:
+Guardamos apenas aquilo de que precisamos para lhe dar a Canja:
 
 | Dados | De quem | Para quê | Base legal |
 | --- | --- | --- | --- |
@@ -20,8 +20,8 @@ Guardamos apenas aquilo de que precisamos para lhe dar o lume:
 | Os dados do negócio: nome, logótipo, morada, contacto de WhatsApp | Clientes | Mostrados publicamente aos compradores; são dados pessoais quando o cliente é um empresário em nome individual | A execução do contrato |
 | Endereço IP, navegador | Quem abre a página pública de um cliente | Servir as páginas; ficam apenas na retenção da própria Cloudflare, nunca nos nossos registos nem nos nossos relatórios de erros | O nosso interesse legítimo em servir as páginas e protegê-las |
 | O seu endereço de email e a sua mensagem, se nos escrever | Quem nos escreve | Responder-lhe | O nosso interesse legítimo em lhe responder |
-| Os agentes que liga, com a data em que cada um foi ligado e usado pela última vez | Clientes | Deixar cada agente trabalhar no lume em nome de quem o ligou | A execução do contrato |
-| Endereço IP | Quem chama a API do lume sem ter sessão iniciada | Limitar quantas chamadas faz um mesmo endereço; contado apenas em memória, nunca guardado nem registado | O nosso interesse legítimo em proteger o lume de chamadas a mais |
+| Os agentes que liga, com a data em que cada um foi ligado e usado pela última vez | Clientes | Deixar cada agente trabalhar na Canja em nome de quem o ligou | A execução do contrato |
+| Endereço IP | Quem chama a API da Canja sem ter sessão iniciada | Limitar quantas chamadas faz um mesmo endereço; contado apenas em memória, nunca guardado nem registado | O nosso interesse legítimo em proteger a Canja de chamadas a mais |
 
 Sem um nome e um email, não podemos criar uma conta; nada mais é obrigatório. Não tomamos decisões automatizadas sobre si, nem definimos perfis.
 
@@ -43,7 +43,7 @@ O endereço IP e o navegador de quem abre uma página pública ficam apenas o te
 
 ## Quem os recebe
 
-Os serviços que usamos para dar o lume recebem os dados de que precisam para isso e só esses. A [lista de serviços](services) diz quais são, o que recebe cada um, e onde. Não vendemos dados pessoais.
+Os serviços que usamos para dar a Canja recebem os dados de que precisam para isso e só esses. A [lista de serviços](services) diz quais são, o que recebe cada um, e onde. Não vendemos dados pessoais.
 
 ## O que fica no seu dispositivo
 
@@ -51,12 +51,12 @@ Nada disto pede o seu consentimento: cada um é necessário para o que nos pediu
 
 | Nome | Onde | Durante quanto tempo | Para quê |
 | --- | --- | --- | --- |
-| `lume_session` | Um cookie do Console, enviado a todos os endereços de lumeserve.com | Até terminar a sessão, ou 30 dias sem a usar | Manter a sessão iniciada |
+| `canja_session` | Um cookie do Console, enviado a todos os endereços de canja.pt | Até terminar a sessão, ou 30 dias sem a usar | Manter a sessão iniciada |
 | `sidebar_state` | Um cookie do Console | 7 dias | Lembrar se deixou a barra lateral aberta ou fechada |
-| `lume.lastAccount` | O armazenamento do navegador, no Console | Até terminar a sessão, ou o apagar | Abrir o Console na última conta que usou |
-| `lume.language` | O armazenamento do navegador, no Console | Até o apagar | Lembrar o idioma que escolheu |
-| `lume_lang` | Um cookie dos catálogos, em cellar.lumeserve.com | 6 meses | Lembrar o idioma que escolheu; só é criado quando escolhe um |
-| `lume_cart` | Um cookie do catálogo de um vendedor, em cellar.lumeserve.com | 30 dias desde a última alteração | Guardar o carrinho que está a preencher |
+| `canja.lastAccount` | O armazenamento do navegador, no Console | Até terminar a sessão, ou o apagar | Abrir o Console na última conta que usou |
+| `canja.language` | O armazenamento do navegador, no Console | Até o apagar | Lembrar o idioma que escolheu |
+| `canja_lang` | Um cookie dos catálogos, em garrafeira.canja.pt | 6 meses | Lembrar o idioma que escolheu; só é criado quando escolhe um |
+| `canja_cart` | Um cookie do catálogo de um vendedor, em garrafeira.canja.pt | 30 dias desde a última alteração | Guardar o carrinho que está a preencher |
 | O lugar no catálogo | O armazenamento do separador, num catálogo | Enquanto o separador estiver aberto | Voltar ao mesmo sítio do catálogo |
 
 ## Os seus direitos

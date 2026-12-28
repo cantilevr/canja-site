@@ -5,7 +5,7 @@ const terms = [
     path: "/pt/terms",
     sections: [
       "Quem somos",
-      "Quem pode usar o lume",
+      "Quem pode usar a Canja",
       "O que fornecemos",
       "As obrigações do cliente",
       "Os agentes do cliente",
@@ -22,7 +22,7 @@ const terms = [
     path: "/en/terms",
     sections: [
       "Who we are",
-      "Who may use lume",
+      "Who may use Canja",
       "What we provide",
       "The customer’s obligations",
       "The customer’s agents",
@@ -47,15 +47,13 @@ for (const { path, sections, agreement, privacy } of terms) {
   test(`${path} names the address agents work through`, async ({ page }) => {
     await page.goto(path);
 
-    await expect(page.getByRole("main")).toContainText("api.lumeserve.com/mcp");
+    await expect(page.getByRole("main")).toContainText("api.canja.pt/mcp");
   });
 
   test(`${path} gives the contact address`, async ({ page }) => {
     await page.goto(path);
 
-    await expect(page.locator('main a[href="mailto:privacidade@lumeserve.com"]')).not.toHaveCount(
-      0,
-    );
+    await expect(page.locator('main a[href="mailto:privacidade@canja.pt"]')).not.toHaveCount(0);
   });
 
   test(`${path} links the data processing agreement`, async ({ page }) => {

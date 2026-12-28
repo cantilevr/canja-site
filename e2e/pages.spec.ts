@@ -95,6 +95,6 @@ for (const { path } of pages) {
     ].entries()) {
       await expect(links.nth(i)).toHaveAttribute("href", `/${lang}/${slug}`);
     }
-    await expect(footer.locator('a[href="mailto:privacidade@lumeserve.com"]')).toHaveCount(1);
+    await expect(footer.locator('a[href="mailto:privacidade@canja.pt"]')).toHaveCount(1);
   });
 }

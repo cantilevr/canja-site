@@ -2,5 +2,5 @@
 // company exists, the provider is a natural person (doc-20, Open: the company).
 export const provider = {
   name: "Diogo Gonçalves",
-  contact: "privacidade@lumeserve.com",
+  contact: "privacidade@canja.pt",
 };
